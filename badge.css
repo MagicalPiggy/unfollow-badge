@@ -1,0 +1,23 @@
+span.pig-unfollow-label {
+  display: inline-flex !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+  margin-inline-start: 8px !important;
+  padding: 0 6px !important;
+  height: 18px !important;
+  border-radius: 4px !important;
+  background: #00ba7c !important;
+  color: #ffffff !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  line-height: 18px !important;
+  font-family: inherit !important;
+  letter-spacing: 0 !important;
+  flex: 0 0 auto !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  white-space: nowrap !important;
+  vertical-align: middle !important;
+  position: static !important;
+  text-decoration: none !important;
+}

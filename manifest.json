@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "未关注标记",
+  "short_name": "未关注",
+  "version": "1.0.1",
+  "description": "在 X 上用绿色标签标出当前账号还未关注的用户。只读，不会自动关注。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "未关注标记",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["core.js", "inject.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["core-isolated.js", "content.js"],
+      "css": ["badge.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

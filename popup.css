@@ -1,0 +1,42 @@
+body {
+  width: 280px;
+  margin: 0;
+  padding: 14px 16px 16px;
+  background: #000;
+  color: #e7e9ea;
+  font: 13px/1.5 "Segoe UI", "WenQuanYi Micro Hei", sans-serif;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+p {
+  margin: 0 0 8px;
+  color: #cfd9de;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.tag {
+  display: inline-block;
+  background: #00ba7c;
+  color: #fff;
+  border-radius: 4px;
+  padding: 0 6px;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.status {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  background: #16181c;
+  color: #e7e9ea;
+}
